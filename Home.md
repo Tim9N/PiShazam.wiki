@@ -8,7 +8,7 @@ Demonstration: [coming soon]
 
 [image of project coming soon]
 
-# Table of Contents
+## Table of Contents
 * [Project Summary](#project-summary)
     * [Parts List](#parts-list)
     * [Application Flow](#application-flow)
@@ -17,19 +17,19 @@ Demonstration: [coming soon]
 * [Usage](#usage)
 * [Future](#future)
 
-# Project Summary
+## Project Summary
 
-## Parts List
+### Parts List
 
-## Application Flow
+### Application Flow
 
-## Diagram
+### Diagram
 
-# Code
+## Code
 
 [short description on how it works]
 
-# Usage
+## Usage
 
 ### Update Python Installation
 
@@ -84,4 +84,4 @@ python3 main.py
 ```
 This will run the recording, identify, also setting up the server and open the localhost in the device. If you want to run the whole system, just run this after Identify Microphone Devices Step.
 
-# Future
+## Future
