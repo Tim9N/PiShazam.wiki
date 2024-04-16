@@ -53,7 +53,7 @@ To identify the microphone devices available on your RaspberryPi, run:
 ```bash
 python3 getdevices.py
 ```
-From the output, check what line number something like this `bcm2835 Headphones: - (hw:3,0)` is on. Set the `dev_index = #` on line 9 of `record.py` to the index of the line when starting counting at 0. (If bcm2835 Headphones: - (hw:3,0) is the third line of the output, set dev_index to 2).
+From the output, check what line number something like this `bcm2835 Headphones: - (hw:3,0)` is on. Set the `dev_index = #` on line 9 of `record.py` to the index of the line when starting counting at 0. (If `bcm2835 Headphones: - (hw:3,0)` is the third line of the output, set `dev_index` to `2`).
 
 ### Record Audio
 
