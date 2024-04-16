@@ -2,8 +2,7 @@
 
 **Team Members:** Timothy Ninan, Ignatius Djaynurdin, Jimin Hwang
 
-Georgia Institute of Technology
-ECE 4180 (Spring 2024)
+Georgia Institute of Technology | ECE 4180 (Spring 2024)
 
 Demonstration: [coming soon]
 
@@ -17,7 +16,6 @@ Demonstration: [coming soon]
 * [Code](#code)
 * [Usage](#usage)
 * [Future](#future)
-
 
 # Project Summary
 
