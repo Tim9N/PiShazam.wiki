@@ -33,7 +33,6 @@ sound to match the audio fingerprint to an extensive database of songs. Once ide
 ### Device Demonstration
 ![IMG_2869](https://github.com/Tim9N/PiShazam/assets/48391797/8cf2f10c-b440-4392-889c-9bfe4a423606)
 
-
 ![IMG_2871](https://github.com/Tim9N/PiShazam/assets/48391797/5896ef44-2e79-4eb2-9fe0-78fc5ed1e72c)
 
 ## Code
