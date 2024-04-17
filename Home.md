@@ -4,8 +4,6 @@
 
 Georgia Institute of Technology | ECE 4180 (Spring 2024)
 
-Demonstration: [coming soon]
-
 [image of project coming soon]
 
 ## Table of Contents
@@ -28,13 +26,17 @@ sound to match the audio fingerprint to an extensive database of songs. Once ide
 * USB-A Microphone - [Link]
 
 ### Application Flow
+![image](https://github.com/Tim9N/PiShazam/assets/48391797/0e748fa4-79eb-40ed-8fca-8974f327dc68)
+
+### Device Demonstration
+![IMG_2869](https://github.com/Tim9N/PiShazam/assets/48391797/8cf2f10c-b440-4392-889c-9bfe4a423606)
 
 
-### Diagram
+![IMG_2871](https://github.com/Tim9N/PiShazam/assets/48391797/5896ef44-2e79-4eb2-9fe0-78fc5ed1e72c)
 
 ## Code
 
-[short description on how it works]
+Running in a constant loop, audio data is recorded from the USB microphone. The data is saved a .wav file which is then sent to the ACRCloud API. The response is parsed for Spotify ID, which is then used to access the Spotify API to receive artist information, album image, and ISRC id. This IRSC is used to receive lyrics from the Musixmatch API. All this information is compiled and displayed on a simple HTML web server running on the Pi.
 
 ## Usage
 
