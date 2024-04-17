@@ -18,10 +18,17 @@ Demonstration: [coming soon]
 * [Future](#future)
 
 ## Project Summary
+Pi-Shazam is an all-in-one solution to provide the power of music recognition wherever you go.
+Integration of a Raspberry Pi with various APIs brought forth a device capable of identifying songs being played and displaying relevant information such as tile, lyrics, artist, and cover art. Using audio recognition technology, the Raspberry Pi will listen to ambient 
+sound to match the audio fingerprint to an extensive database of songs. Once identified, the device will fetch and display the song's lyrics, artist biography, album cover, and additional information on a connected display.
 
 ### Parts List
+* Raspberry Pi 4 - [link]
+* Housing with Display - [link]
+* USB-A Microphone - [Link]
 
 ### Application Flow
+
 
 ### Diagram
 
