@@ -39,6 +39,7 @@ sound to match the audio fingerprint to an extensive database of songs. Once ide
 ## Code
 
 Running in a constant loop, audio data is recorded from the USB microphone. The data is saved a .wav file which is then sent to the ACRCloud API. The response is parsed for Spotify ID, which is then used to access the Spotify API to receive artist information, album image, and ISRC id. This IRSC is used to receive lyrics from the Musixmatch API. All this information is compiled and displayed on a simple HTML web server running on the Pi.
+All code used is available in the repository.
 
 ## Usage
 
