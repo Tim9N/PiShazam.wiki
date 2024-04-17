@@ -12,7 +12,7 @@ Demonstration: [https://youtu.be/dUziRmKeH2s?feature=shared](https://youtu.be/dU
 * [Project Summary](#project-summary)
     * [Parts List](#parts-list)
     * [Application Flow](#application-flow)
-    * [Diagram](#diagram)
+    * [Device](#device)
 * [Code](#code)
 * [Usage](#usage)
 * [Future](#future)
