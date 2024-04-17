@@ -6,7 +6,7 @@ Georgia Institute of Technology | ECE 4180 (Spring 2024)
 
 Demonstration: [https://youtu.be/dUziRmKeH2s?feature=shared](https://youtu.be/dUziRmKeH2s?feature=shared)
 
-![IMG_5176](https://github.com/Tim9N/PiShazam/assets/48391797/70275b5d-1d1f-41ce-be70-d02fae744790)
+<img width="894" alt="Screenshot 2024-04-17 at 1 04 27 PM" src="https://github.com/Tim9N/PiShazam/assets/48391797/805bc22f-2958-4e8e-a45a-85023b3f2691">
 
 ## Table of Contents
 * [Project Summary](#project-summary)
