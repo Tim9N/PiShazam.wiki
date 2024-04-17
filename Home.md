@@ -6,6 +6,8 @@ Georgia Institute of Technology | ECE 4180 (Spring 2024)
 
 [image of project coming soon]
 
+Demonstration: [https://youtu.be/dUziRmKeH2s?feature=shared](https://youtu.be/dUziRmKeH2s?feature=shared)
+
 ## Table of Contents
 * [Project Summary](#project-summary)
     * [Parts List](#parts-list)
@@ -94,3 +96,4 @@ python3 main.py
 This will run the recording, identify, also setting up the server and open the localhost in the device. If you want to run the whole system, just run this after Identify Microphone Devices Step.
 
 ## Future
+In the future, we hope to streamline setup with the multiple APIs by creating appropriate methods. Additionally, we hope to make the device completely wireless with an embedded battery. 
