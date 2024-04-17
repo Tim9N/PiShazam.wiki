@@ -23,9 +23,9 @@ Integration of a Raspberry Pi with various APIs brought forth a device capable o
 sound to match the audio fingerprint to an extensive database of songs. Once identified, the device will fetch and display the song's lyrics, artist biography, album cover, and additional information on a connected display.
 
 ### Parts List
-* Raspberry Pi 4 - [link]
-* Housing with Display - [link]
-* USB-A Microphone - [Link]
+* Raspberry Pi 4 - [Adafruit](https://www.adafruit.com/product/4295?gad_source=1&gclid=CjwKCAjw5v2wBhBrEiwAXDDoJSQPsrIHKzvc5uWM4dFaE3wK7b8pJ3qAoUsxmpf6tazPlkuhjpLrJRoCF4wQAvD_BwE)
+* Housing with Display - [Amazon](https://www.amazon.com/Miuzei-Raspberry-Full-Angle-Heatsinks-Raspbian/dp/B07XBVF1C9/ref=asc_df_B07XBVF1C9/?tag=hyprod-20&linkCode=df0&hvadid=647148730756&hvpos=&hvnetw=g&hvrand=9336044598883695615&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1015254&hvtargid=pla-979416725518&psc=1&mcid=01424fc756913a0aa3d36f6f04cda14b)
+* USB-A Microphone - [Adafruit](https://www.adafruit.com/product/3367?gad_source=1&gclid=CjwKCAjw5v2wBhBrEiwAXDDoJYAHPYSOAACpf7_GorCyIBdlnikaaegm9tCG_HPGHqDj2RS4Fa83exoCLzoQAvD_BwE)
 
 ### Application Flow
 ![image](https://github.com/Tim9N/PiShazam/assets/48391797/0e748fa4-79eb-40ed-8fca-8974f327dc68)
