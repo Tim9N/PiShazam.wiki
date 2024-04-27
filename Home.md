@@ -96,4 +96,10 @@ python3 main.py
 This will run the recording, identify, also setting up the server and open the localhost in the device. If you want to run the whole system, just run this after Identify Microphone Devices Step.
 
 ## Future
-In the future, we hope to streamline setup with the multiple APIs by creating appropriate methods. Additionally, we hope to make the device completely wireless with an embedded battery. 
+In the future, we hope to streamline setup with multiple APIs by creating appropriate methods. 
+There are several improvements we would like to make in the future:
+1. Make the device completely wireless by embedding a battery to enhance portability.
+2. Use multiple threads (loops to record the song/audio) to shorten the screen update duration.
+3. Update the Pi driver to improve the touchscreen's smoothness.
+4. Add a function to track the lyrics [Challenge].
+
